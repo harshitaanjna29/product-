@@ -1,1 +1,2 @@
 "hello git"
+"this is written in feature 1 branch"
